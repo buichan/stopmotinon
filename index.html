@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ストップモーションアニメ診断</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>ストップモーションアニメ診断</h1>
+
+    <section id="start-screen">
+      <p>14個の質問に「そう思う」か「そう思わない」で答えてください。</p>
+      <button id="start-button" type="button">診断スタート</button>
+    </section>
+
+    <section id="quiz-screen" hidden>
+      <p id="progress"></p>
+      <p id="question-text"></p>
+      <div class="buttons">
+        <button id="yes-button" type="button">そう思う</button>
+        <button id="no-button" type="button">そう思わない</button>
+      </div>
+    </section>
+
+    <section id="result-screen" hidden>
+      <p>あなたにおすすめの作品は…</p>
+      <div id="result-list"></div>
+      <button id="retry-button" type="button">もう一度診断する</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
